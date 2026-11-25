@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Data Team Via.com Indonesia — 15th Anniversary</title>
+  <meta name="description" content="Data Team presentation for Via.com Indonesia's 15th anniversary. One Truth. Clear Causes. Real Growth." />
+
+  <!-- Web fonts. For offline presentations, self-host the files in assets/fonts/
+       and uncomment the @font-face rules at the top of css/style.css. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('via15.theme');
+        var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+      } catch (err) { /* storage unavailable */ }
+    })();
+  </script>
+</head>
+<body>
+  <div class="viewport">
+    <main class="stage" id="stage" aria-roledescription="slide deck" aria-label="Data Team Via 15th anniversary presentation" data-i18n-aria="ui.stage">
+      <div class="stage-dots" aria-hidden="true"></div>
+
+      <!-- ---------- Slide 1 : Title ---------- -->
+      <section class="slide slide--title" id="slide-1" data-num="01" aria-roledescription="slide" aria-label="Slide 1 of 8: Title" data-i18n-aria="s1.aria">
+        <div class="title-grid">
+          <div class="title-main">
+            <span class="kicker sticker--kicker" data-i18n="s1.kicker">Data Team &middot; 15th Anniversary</span>
+            <h1 class="display-xl">
+              <span class="line" data-i18n="s1.title1">Data Team</span>
+              <span class="line line--sub" data-i18n-html="s1.title2">Via.com <mark>Indonesia</mark></span>
+            </h1>
+            <div class="tagline-band"><span data-i18n="s1.tagline">One Truth. Clear Causes. Real Growth</span></div>
+          </div>
+
+          <div class="title-side" aria-hidden="true">
+            <div class="year-badge">
+              <span class="year-badge__num">2026</span>
+              <span class="year-badge__label">15 Years</span>
+            </div>
+            <div class="shape shape--circle"></div>
+            <div class="shape shape--square"></div>
+            <svg class="shape shape--arrow" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M12 96 L96 12 M96 12 H44 M96 12 V64" stroke="currentColor" stroke-width="10" stroke-linecap="square" />
+            </svg>
+            <div class="vertical-tag" data-i18n="s1.vertical">One Truth &middot; Clear Causes &middot; Real Growth</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 2 : Meet the Team ---------- -->
+      <section class="slide slide--team" id="slide-2" data-num="02" aria-roledescription="slide" aria-label="Slide 2 of 8: Meet the team" data-i18n-aria="s2.aria">
+        <div class="team">
+          <header class="team-head">
+            <span class="kicker" data-i18n="s2.kicker">02 / Who we are</span>
+            <h2 class="display-l" data-i18n-html="s2.title">Meet the<br /><mark>Team</mark></h2>
+            <p class="lede" data-i18n="s2.note">Small team. Wide impact.</p>
+            <div class="team-rule" aria-hidden="true"></div>
+          </header>
+
+          <div class="team-list">
+            <svg class="team-arrow" viewBox="0 0 960 796" preserveAspectRatio="none" aria-hidden="true">
+              <path class="team-arrow__line" d="M 418 64 H 640 V 152" />
+              <path class="team-arrow__head" d="M 610 122 L 640 162 L 670 122 Z" />
+            </svg>
+
+            <article class="person-card person-card--a">
+              <div class="person-photo">
+                <img class="person-img" src="assets/team/person-1.jpeg" data-fallback="assets/teams/person-1.jpeg"
+                  alt="Portrait of Willy Rizkiyan, Solution Architect" data-i18n-alt="team.alt1" data-initials="WR" />
+              </div>
+              <div class="person-meta">
+                <span class="person-role" data-i18n="team.role1">Solution Architect</span>
+                <h3 class="person-name" data-i18n="team.name1" data-nickname>*Willy* Rizkiyan</h3>
+              </div>
+              <span class="person-index" aria-hidden="true">01</span>
+            </article>
+
+            <article class="person-card person-card--b">
+              <div class="person-photo">
+                <img class="person-img" src="assets/team/person-2.png" data-fallback="assets/teams/person-2.png"
+                  alt="Portrait of Alreza M Amror, Development" data-i18n-alt="team.alt2" data-initials="AM" />
+              </div>
+              <div class="person-meta">
+                <span class="person-role" data-i18n="team.role2">Development</span>
+                <h3 class="person-name" data-i18n="team.name2" data-nickname>*Alreza* M Amror</h3>
+              </div>
+              <span class="person-index" aria-hidden="true">02</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 3 : Our Role ---------- -->
+      <section class="slide slide--role" id="slide-3" data-num="03" aria-roledescription="slide" aria-label="Slide 3 of 8: Our role" data-i18n-aria="s3.aria">
+        <div class="role-layout">
+          <header class="slide-head">
+            <span class="kicker" data-i18n="s3.kicker">03 / Our role</span>
+            <h2 class="display-l" data-i18n-html="s3.statement">Build <mark>Visibility</mark></h2>
+            <p class="lede" data-i18n="s3.note">We turn raw data into one shared, trusted view of the business.</p>
+          </header>
+
+          <div class="role-grid">
+            <article class="card role-card" style="--accent: var(--yellow)">
+              <span class="card-num" aria-hidden="true">01</span>
+              <span class="role-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <rect x="8" y="36" width="10" height="18" stroke="currentColor" stroke-width="4" />
+                  <rect x="25" y="24" width="10" height="30" stroke="currentColor" stroke-width="4" />
+                  <rect x="42" y="12" width="10" height="42" stroke="currentColor" stroke-width="4" />
+                </svg>
+              </span>
+              <h3 class="card-title" data-i18n="s3.card1.title">Reporting Automations</h3>
+              <p class="card-text" data-i18n="s3.card1.desc">Reports that run themselves.</p>
+            </article>
+
+            <article class="card role-card" style="--accent: var(--pink)">
+              <span class="card-num" aria-hidden="true">02</span>
+              <span class="role-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <ellipse cx="32" cy="14" rx="20" ry="8" stroke="currentColor" stroke-width="4" />
+                  <path d="M12 14v36c0 4.4 9 8 20 8s20-3.6 20-8V14" stroke="currentColor" stroke-width="4" />
+                  <path d="M12 32c0 4.4 9 8 20 8s20-3.6 20-8" stroke="currentColor" stroke-width="4" />
+                </svg>
+              </span>
+              <h3 class="card-title" data-i18n="s3.card2.title">Single Source of Truth</h3>
+              <p class="card-text" data-i18n="s3.card2.desc">One number. One definition.</p>
+            </article>
+
+            <article class="card role-card" style="--accent: var(--blue)">
+              <span class="card-num" aria-hidden="true">03</span>
+              <span class="role-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <circle cx="27" cy="27" r="17" stroke="currentColor" stroke-width="4" />
+                  <path d="M40 40l16 16" stroke="currentColor" stroke-width="6" />
+                  <path d="M19 30l6-7 5 6 6-9" stroke="currentColor" stroke-width="4" />
+                </svg>
+              </span>
+              <h3 class="card-title" data-i18n="s3.card3.title">Root Cause Analytics</h3>
+              <p class="card-text" data-i18n="s3.card3.desc">Find the why, not just the what.</p>
+            </article>
+
+            <article class="card role-card" style="--accent: var(--green)">
+              <span class="card-num" aria-hidden="true">04</span>
+              <span class="role-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M10 52V32M10 52h44" stroke="currentColor" stroke-width="4" />
+                  <path d="M20 40l10-12 8 7 14-19" stroke="currentColor" stroke-width="4" />
+                  <path d="M52 16h-11M52 16v11" stroke="currentColor" stroke-width="4" />
+                </svg>
+              </span>
+              <h3 class="card-title" data-i18n="s3.card4.title">Revenue Optimizations</h3>
+              <p class="card-text" data-i18n="s3.card4.desc">Turn insight into action.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 4 : Our Contribution ---------- -->
+      <section class="slide slide--contrib" id="slide-4" data-num="04" aria-roledescription="slide" aria-label="Slide 4 of 8: Our contribution" data-i18n-aria="s4.aria">
+        <header class="slide-head slide-head--tight">
+          <span class="kicker" data-i18n="s4.kicker">04 / Our contribution</span>
+          <h2 class="display-m" data-i18n-html="s4.title">What we <mark>shipped</mark></h2>
+        </header>
+
+        <div class="contrib-grid">
+          <article class="contrib-card" style="--accent: var(--yellow)">
+            <div class="footage" data-carousel aria-roledescription="carousel" aria-label="SSOT screenshots" data-i18n-aria="c1.aria">
+              <div class="footage-viewport">
+                <img class="footage-img is-active" src="assets/contributions/SSOT/data.png"
+                  alt="Code editor showing the KYC dashboard automation scripts" data-i18n-alt="c1.alt1" />
+                <img class="footage-img" src="assets/contributions/SSOT/postgreSQL.png"
+                  alt="Database client running a sales flight query with materialized views" data-i18n-alt="c1.alt2" />
+              </div>
+              <span class="footage-chip" aria-hidden="true" data-i18n="c1.chip">01</span>
+              <div class="footage-bar">
+                <button type="button" class="footage-btn" data-carousel-prev aria-label="Previous screenshot" data-i18n-aria="ui.shotPrev">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 4L7 12l8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+                <span class="footage-count" aria-hidden="true"><span data-carousel-current>1</span>/<span data-carousel-total>2</span></span>
+                <button type="button" class="footage-btn" data-carousel-next aria-label="Next screenshot" data-i18n-aria="ui.shotNext">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="contrib-meta">
+              <h3 class="contrib-title" data-i18n="c1.title">SSOT</h3>
+              <p class="contrib-sub" data-i18n="c1.sub">One trusted data layer.</p>
+              <span class="impact-label" data-i18n="c1.impact">Easy access to information</span>
+            </div>
+          </article>
+
+          <article class="contrib-card" style="--accent: var(--green)">
+            <div class="footage" data-carousel aria-roledescription="carousel" aria-label="Automated Report screenshots" data-i18n-aria="c2.aria">
+              <div class="footage-viewport">
+                <img class="footage-img is-active" src="assets/contributions/Automated%20Report/flow%20report.png"
+                  alt="Automated Workload" data-i18n-alt="c2.alt1" />
+                <img class="footage-img is-active" src="assets/contributions/Automated%20Report/email%20morning.png"
+                  alt="Automated Workload" data-i18n-alt="c2.alt1" />
+              </div>
+              <span class="footage-chip" aria-hidden="true" data-i18n="c2.chip">02</span>
+              <div class="footage-bar">
+                <button type="button" class="footage-btn" data-carousel-prev aria-label="Previous screenshot" data-i18n-aria="ui.shotPrev">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 4L7 12l8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+                <span class="footage-count" aria-hidden="true"><span data-carousel-current>1</span>/<span data-carousel-total>1</span></span>
+                <button type="button" class="footage-btn" data-carousel-next aria-label="Next screenshot" data-i18n-aria="ui.shotNext">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="contrib-meta">
+              <h3 class="contrib-title" data-i18n="c2.title">Automated Report</h3>
+              <p class="contrib-sub" data-i18n="c2.sub">Automated Workload and Manual Reports</p>
+              <span class="impact-label" data-i18n="c2.impact">Reduce manual workload</span>
+            </div>
+          </article>
+
+          <article class="contrib-card" style="--accent: var(--blue)">
+            <div class="footage" data-carousel aria-roledescription="carousel" aria-label="Dashboard Dev screenshots" data-i18n-aria="c3.aria">
+              <div class="footage-viewport">
+                <img class="footage-img is-active" src="assets/contributions/Dashboard%20Dev/Power%20BI.png"
+                  alt="Power BI summary dashboard with agents, transactions and sales trend" data-i18n-alt="c3.alt1" />
+                <img class="footage-img" src="assets/contributions/Dashboard%20Dev/products.png"
+                  alt="Product funnel dashboard showing search, review and booking metrics" data-i18n-alt="c3.alt2" />
+              </div>
+              <span class="footage-chip" aria-hidden="true" data-i18n="c3.chip">03</span>
+              <div class="footage-bar">
+                <button type="button" class="footage-btn" data-carousel-prev aria-label="Previous screenshot" data-i18n-aria="ui.shotPrev">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 4L7 12l8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+                <span class="footage-count" aria-hidden="true"><span data-carousel-current>1</span>/<span data-carousel-total>2</span></span>
+                <button type="button" class="footage-btn" data-carousel-next aria-label="Next screenshot" data-i18n-aria="ui.shotNext">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="3" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="contrib-meta">
+              <h3 class="contrib-title" data-i18n="c3.title">Dashboard Dev</h3>
+              <p class="contrib-sub" data-i18n="c3.sub">Power BI and product funnels.</p>
+              <span class="impact-label" data-i18n="c3.impact">Faster decision making</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 5 : Challenges & Opportunities ---------- -->
+      <section class="slide slide--pairs" id="slide-5" data-num="05" aria-roledescription="slide" aria-label="Slide 5 of 8: Challenges and opportunities" data-i18n-aria="s5.aria">
+        <header class="slide-head slide-head--tight">
+          <span class="kicker" data-i18n="s5.kicker">05 / Our opportunity</span>
+          <h2 class="display-m"><span data-i18n="s5.titleA">Challenges</span> <span class="arrow-inline" aria-hidden="true">&rarr;</span> <mark data-i18n="s5.titleB">Opportunities</mark></h2>
+        </header>
+
+        <div class="pairs">
+          <div class="pairs-head">
+            <span class="col-label col-label--challenge" data-i18n="s5.colChallenge">Challenges</span>
+            <span class="col-label col-label--opp" data-i18n="s5.colOpp">Opportunities</span>
+          </div>
+
+          <ol class="pair-list">
+            <li class="pair-row">
+              <div class="pair-box pair-box--challenge">
+                <span class="pair-num" aria-hidden="true">01</span>
+                <p data-i18n="s5.c1">High Operational Load (Data and Reporting)</p>
+              </div>
+              <span class="pair-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pair-box pair-box--opp">
+                <span class="pair-num" aria-hidden="true">01</span>
+                <p data-i18n="s5.o1">Automated Report and Database Management Clarity</p>
+              </div>
+            </li>
+            <li class="pair-row">
+              <div class="pair-box pair-box--challenge">
+                <span class="pair-num" aria-hidden="true">02</span>
+                <p data-i18n="s5.c2">Limited Access to All Database</p>
+              </div>
+              <span class="pair-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pair-box pair-box--opp">
+                <span class="pair-num" aria-hidden="true">02</span>
+                <p data-i18n="s5.o2">Data Integration Main DB / Scraping</p>
+              </div>
+            </li>
+            <li class="pair-row">
+              <div class="pair-box pair-box--challenge">
+                <span class="pair-num" aria-hidden="true">03</span>
+                <p data-i18n="s5.c3">Deeper Business Acumen</p>
+              </div>
+              <span class="pair-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pair-box pair-box--opp">
+                <span class="pair-num" aria-hidden="true">03</span>
+                <p data-i18n="s5.o3">Partnering with Other Department</p>
+              </div>
+            </li>
+            <li class="pair-row">
+              <div class="pair-box pair-box--challenge">
+                <span class="pair-num" aria-hidden="true">04</span>
+                <p data-i18n="s5.c4">End to End VIA Portal Process Flow</p>
+              </div>
+              <span class="pair-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pair-box pair-box--opp">
+                <span class="pair-num" aria-hidden="true">04</span>
+                <p data-i18n="s5.o4">Process Understanding</p>
+              </div>
+            </li>
+            <li class="pair-row">
+              <div class="pair-box pair-box--challenge">
+                <span class="pair-num" aria-hidden="true">05</span>
+                <p data-i18n="s5.c5">Request-based Workflow</p>
+              </div>
+              <span class="pair-arrow" aria-hidden="true">&rarr;</span>
+              <div class="pair-box pair-box--opp">
+                <span class="pair-num" aria-hidden="true">05</span>
+                <p data-i18n="s5.o5">Data Proactive and Automated Alert</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 6 : Our Connection ---------- -->
+      <section class="slide slide--hub" id="slide-6" data-num="06" aria-roledescription="slide" aria-label="Slide 6 of 8: Our connection" data-i18n-aria="s6.aria">
+        <header class="slide-head slide-head--tight">
+          <span class="kicker" data-i18n="s6.kicker">06 / Our connection</span>
+          <h2 class="display-m" data-i18n-html="s6.title">Who we <mark>connect with</mark></h2>
+        </header>
+
+        <div class="hub" role="img" aria-label="Hub and spoke diagram: Data Team at the center, connected to Product Team, Marketing, IT, Commercial, Operation, Finance and Distribution." data-i18n-aria="s6.diagram">
+          <svg class="hub-lines" viewBox="0 0 1728 580" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="864" y1="298" x2="864" y2="58" />
+            <line x1="864" y1="298" x2="1349" y2="148" />
+            <line x1="864" y1="298" x2="1468" y2="351" />
+            <line x1="864" y1="298" x2="1133" y2="514" />
+            <line x1="864" y1="298" x2="595" y2="514" />
+            <line x1="864" y1="298" x2="260" y2="351" />
+            <line x1="864" y1="298" x2="379" y2="148" />
+            <ellipse class="hub-ring" cx="864" cy="298" rx="430" ry="145" />
+          </svg>
+
+          <div class="hub-center">
+            <span class="hub-center__label" aria-hidden="true">HUB</span>
+            <span class="hub-center__name" data-i18n="s6.center">Data Team</span>
+          </div>
+
+          <div class="hub-node hub-node--product" style="--x: 864px; --y: 58px; --accent: var(--yellow)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n1">Product Team</span>
+          </div>
+          <div class="hub-node hub-node--marketing" style="--x: 1349px; --y: 148px; --accent: var(--pink)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n2">Marketing</span>
+          </div>
+          <div class="hub-node hub-node--it" style="--x: 1468px; --y: 351px; --accent: var(--orange)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n3">IT</span>
+          </div>
+          <div class="hub-node hub-node--commercial" style="--x: 1133px; --y: 514px; --accent: var(--blue)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n4">Commercial</span>
+          </div>
+          <div class="hub-node hub-node--operation" style="--x: 595px; --y: 514px; --accent: var(--green)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n5">Operation</span>
+          </div>
+          <div class="hub-node hub-node--finance" style="--x: 260px; --y: 351px; --accent: var(--yellow)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n6">Finance</span>
+          </div>
+          <div class="hub-node hub-node--distribution" style="--x: 379px; --y: 148px; --accent: var(--pink)">
+            <span class="hub-node__dot" aria-hidden="true"></span>
+            <span data-i18n="s6.n7">Distribution</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 7 : Our Future ---------- -->
+      <section class="slide slide--future" id="slide-7" data-num="07" aria-roledescription="slide" aria-label="Slide 7 of 8: Our future" data-i18n-aria="s7.aria">
+        <header class="slide-head slide-head--tight">
+          <span class="kicker" data-i18n="s7.kicker">07 / Our future</span>
+          <h2 class="display-m" data-i18n-html="s7.title">Where we're <mark>heading</mark></h2>
+        </header>
+
+        <div class="future-grid">
+          <article class="future-card" style="--accent: var(--blue)">
+            <span class="future-num" aria-hidden="true">01</span>
+            <span class="tag-chip" data-i18n="s7.i1.tag">One Truth</span>
+            <h3 class="future-title" data-i18n="s7.i1.title">Database management and optimization</h3>
+            <p class="future-text" data-i18n="s7.i1.desc">A clean, governed and fast data foundation.</p>
+          </article>
+
+          <article class="future-card" style="--accent: var(--pink)">
+            <span class="future-num" aria-hidden="true">02</span>
+            <span class="tag-chip" data-i18n="s7.i2.tag">Clear Causes</span>
+            <h3 class="future-title" data-i18n="s7.i2.title">Automation workflow</h3>
+            <p class="future-text" data-i18n="s7.i2.desc">Less manual work. More repeatable results.</p>
+          </article>
+
+          <article class="future-card" style="--accent: var(--green)">
+            <span class="future-num" aria-hidden="true">03</span>
+            <span class="tag-chip" data-i18n="s7.i3.tag">Real Growth</span>
+            <h3 class="future-title" data-i18n="s7.i3.title">Predictive and Perspective Analytics</h3>
+            <p class="future-text" data-i18n="s7.i3.desc">From reporting the past to shaping what comes next.</p>
+          </article>
+        </div>
+
+        <div class="future-band">
+          <span class="future-band__mark" aria-hidden="true">&#10033;</span>
+          <span data-i18n="s7.band">One Truth. Clear Causes. Real Growth</span>
+        </div>
+      </section>
+
+      <!-- ---------- Slide 8 : Thank you ---------- -->
+      <section class="slide slide--thanks" id="slide-8" data-num="08" aria-roledescription="slide" aria-label="Slide 8 of 8: Thank you" data-i18n-aria="s8.aria">
+        <div class="thanks">
+          <span class="kicker sticker--kicker" data-i18n="s8.kicker">Data Team &middot; Via.com Indonesia</span>
+          <h2 class="thanks-title">
+            <span class="thanks-en">Thank you</span>
+            <span class="thanks-id" data-i18n-html="s8.thanksAlt"><mark>Terima kasih</mark></span>
+          </h2>
+          <div class="tagline-band tagline-band--wide"><span data-i18n="s8.tagline">One Truth. Clear Causes. Real Growth</span></div>
+          <p class="thanks-note" data-i18n="s8.note">2026 &middot; 15th Anniversary</p>
+
+          <div class="thanks-shapes" aria-hidden="true">
+            <div class="shape shape--square shape--thanks"></div>
+            <div class="shape shape--circle shape--thanks"></div>
+            <svg class="shape shape--arrow shape--thanks-arrow" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <path d="M12 96 L96 12 M96 12 H44 M96 12 V64" stroke="currentColor" stroke-width="10" stroke-linecap="square" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Chrome ---------- -->
+      <div class="chrome chrome--top">
+        <button type="button" class="btn btn--icon" id="themeToggle" aria-label="Switch to dark theme" title="Theme (T)">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2.5" />
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+        </button>
+        <button type="button" class="btn btn--lang" id="langToggle" aria-label="Switch language to Indonesian" title="Language (L)">
+          <span id="langLabel">ID</span>
+        </button>
+        <button type="button" class="btn btn--icon" id="fsToggle" aria-label="Enter fullscreen" title="Fullscreen (F)">
+          <svg class="icon icon--expand" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+          <svg class="icon icon--collapse" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M9 3v6H3M15 3v6h6M9 21v-6H3M15 21v-6h6" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="chrome chrome--bottom">
+        <div class="counter" aria-live="polite" aria-atomic="true">
+          <span class="counter__current" id="counterCurrent">01</span>
+          <span class="counter__total" id="counterTotal">/ 08</span>
+        </div>
+        <div class="nav">
+          <button type="button" class="btn btn--nav" id="prevBtn" aria-label="Previous slide" data-i18n-aria="ui.prev">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 4L7 12l8 8" stroke="currentColor" stroke-width="3" /></svg>
+          </button>
+          <button type="button" class="btn btn--nav" id="nextBtn" aria-label="Next slide" data-i18n-aria="ui.next">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="3" /></svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="progress" id="progress" aria-label="Slide progress" data-i18n-aria="ui.progress"></nav>
+    </main>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
