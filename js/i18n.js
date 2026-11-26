@@ -36,7 +36,7 @@
         kicker: 'Data Team · 15th Anniversary',
         title1: 'Data Team',
         title2: 'Via.com <mark>Indonesia</mark>',
-        tagline: 'One Truth. Clear Causes. Real Growth',
+        tagline: 'Take Complexity Out. Bring Quality and Affordability in.',
         vertical: 'One Truth · Clear Causes · Real Growth'
       },
 
